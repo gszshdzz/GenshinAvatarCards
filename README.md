@@ -25,6 +25,12 @@ B方卡和C立绘存在两张*魈 菲米尼 琳妮特 林尼 芙宁娜*的立绘
 
 ## 索引
 
+#### 7.4
+
+20261222  [青枰](帖子/7.4-2.md) [米游社](https://www.miyoushe.com/ys/article/80455439)
+
+20261222  [萍末](帖子/7.4-1.md) [米游社](https://www.miyoushe.com/ys/article/80450386)
+
 #### 7.3
 
 20261107  [达妮卡](帖子/7.3-2.md) [米游社](https://www.miyoushe.com/ys/article/79401976)

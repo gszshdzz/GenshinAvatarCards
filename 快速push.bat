@@ -2,7 +2,7 @@
 git add .
 git status
 pause
-set /p c=commitËµÃ÷£º
+set /p c=commitè¯´æ˜Žï¼š
 git commit -m %c%
 git push
 start "" "https://github.com/gszshdzz/GenshinAvatarCards"
